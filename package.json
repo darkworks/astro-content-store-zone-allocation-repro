@@ -1,0 +1,14 @@
+{
+  "name": "astro-content-store-zone-allocation-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproduction: astro build aborts with V8 'Zone Allocation failed' once the content data store passes 134,217,726 two-byte characters (nodejs/node#66489).",
+  "scripts": {
+    "build": "astro build",
+    "build:workaround": "node --no-json-stringify-fast-path node_modules/astro/bin/astro.mjs build"
+  },
+  "dependencies": {
+    "astro": "7.4.13"
+  }
+}

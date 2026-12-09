@@ -1,0 +1,9 @@
+---
+import { getCollection } from 'astro:content';
+const pages = await getCollection('pages');
+---
+<html lang="en">
+  <body>
+    <p>{pages.length} entries in the collection.</p>
+  </body>
+</html>
